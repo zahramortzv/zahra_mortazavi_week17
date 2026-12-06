@@ -1,0 +1,37 @@
+import "../App.css"
+import Modal from "./Modal"
+import SearchBar from "./SearchBar"
+import ContactsList from "./ContactsList"
+import Contacts from "./Contacts"
+import { useState } from "react"
+
+function Home() {
+  const [showForm, setShowForm] = useState(false);
+  const [search, setSearch] = useState("");
+
+  return (
+     <div className="app" dir="rtl">
+      <header className="top">
+        <h1>Contact App</h1>
+        <p> تعداد مخاطبین: {}</p>
+      </header>
+
+      <div className="toolbar">
+        <SearchBar value={search} onChange={setSearch} />
+        <button className="btn primary add-btn" onClick={() => setShowForm(true)}>
+          + افزودن
+        </button>
+      </div>
+
+    <ContactsList search={ search }/>
+    
+      {showForm && (
+        <Modal title="مخاطب جدید" onClose={() => setShowForm(false)}>
+          <Contacts onClose={() => setShowForm(false)}/>
+        </Modal>
+      )}
+    </div>
+  )
+}
+
+export default Home
