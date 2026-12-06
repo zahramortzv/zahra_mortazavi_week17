@@ -6,6 +6,13 @@
       "lastName": "مرتضوی",
       "email": "zahramortazavi23@gmail.com",
       "phone": "09182156121"
+    },
+    {
+      "id": "1c7d",
+      "name": "سیده زهرا",
+      "lastName": "مرتضوی",
+      "email": "zahramortazavi23@gmail.com",
+      "phone": "09182156121"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

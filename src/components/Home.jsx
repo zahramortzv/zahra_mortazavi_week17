@@ -3,17 +3,22 @@ import Modal from "./Modal"
 import SearchBar from "./SearchBar"
 import ContactsList from "./ContactsList"
 import Contacts from "./Contacts"
-import { useState } from "react"
+import { useState,useContext } from "react"
+import { ContactContext } from "../context/ContactContext"
 
 function Home() {
+
+  const { state } = useContext(ContactContext);
+  const contacts = state.contacts;
   const [showForm, setShowForm] = useState(false);
   const [search, setSearch] = useState("");
+
 
   return (
      <div className="app" dir="rtl">
       <header className="top">
         <h1>Contact App</h1>
-        <p> تعداد مخاطبین: {}</p>
+        <p> تعداد مخاطبین: {contacts.length}</p>
       </header>
 
       <div className="toolbar">
