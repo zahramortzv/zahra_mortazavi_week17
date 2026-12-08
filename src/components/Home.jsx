@@ -22,7 +22,11 @@ function Home() {
       </header>
 
       <div className="toolbar">
-        <SearchBar value={search} onChange={setSearch} />
+       <SearchBar
+        value={search}
+        onChange={setSearch}
+        placeholder="جستجو با نام، نام خانوادگی یا ایمیل..."
+      />
         <button className="btn primary add-btn" onClick={() => setShowForm(true)}>
           + افزودن
         </button>
