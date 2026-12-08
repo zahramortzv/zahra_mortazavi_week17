@@ -36,13 +36,13 @@ The application uses React for the frontend and JSON Server as a mock REST API f
 ## Screenshots
 
 ### Home Page
-![Home Page](./screenshots/home.png)
+![Home Page](./screenshots/home.PNG)
 
 ### Add Contact
-![Add Contact](./screenshots/add-contact.png)
+![Add Contact](./screenshots/add-contact.PNG)
 
 ### Edit Contact
-![Edit Contact](./screenshots/edit-contact.png)
+![Edit Contact](./screenshots/edit-contact.PNG)
 
 ## Technologies Used
 
